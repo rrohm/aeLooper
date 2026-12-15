@@ -34,7 +34,7 @@ notes. One codebase builds both a standalone application and a VST3 plugin.
 - **Key commands** (work when the window has focus): `1`..`4` toggle
   record/overdub of the channel, `Alt+1..4` toggles mute, `Shift+1..4`
   undoes, `Ctrl+1..4` redoes. Numpad digits work as well.
-- **MIDI remote control** (note-on messages, fixed mapping for now):
+- **MIDI remote control** (note-on messages, fixed mapping for now - **untested**):
 
   | Function       | Ch 1     | Ch 2 | Ch 3 | Ch 4 |
   |----------------|----------|------|------|------|
