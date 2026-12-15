@@ -5,6 +5,8 @@ defines the loop length for all channels; every channel can overdub, mute and
 undo/redo independently, and the whole looper is remote-controllable via MIDI
 notes. One codebase builds both a standalone application and a VST3 plugin.
 
+![aeLooper](./docs/screenshots/Screenshot_20261215_091419.png)
+
 ## Features
 
 - **4 parallel loop channels.** Each channel accumulates its audio in a single
